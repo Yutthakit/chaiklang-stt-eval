@@ -1,0 +1,16 @@
+# from the brief's security baseline (issue #7)
+drain-patch.log
+drain-verbose.log
+drain_watch.log
+batch.log
+batch-verbose.log
+*-verbose.log
+transcripts/eval/
+.pytest_cache/
+.coverage
+
+# python / uv
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

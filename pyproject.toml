@@ -1,0 +1,19 @@
+[project]
+name = "chaiklang-stt-eval"
+version = "0.1.0"
+description = "Thai-aware STT evaluation — fixes the STT Eval Baseline bugs (root cause: the tokenizer)."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pythainlp>=5.0",   # Bug 1 fix: real Thai word tokenization (newmm)
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+stt-eval = "cli:main"
+
+# Run with uv (Nat's Python tool of choice):
+#   uv run --with pythainlp python3 cli.py --demo
+#   uv run --with pytest --with pythainlp pytest -q
